@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>موقع أسامة الفوري</title>
+<style>
+body{margin:0;font-family:Tahoma;background:#f0f2f5}
+header{background:#111;color:#fff;padding:20px;text-align:center}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:bold}
+section{padding:30px;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;margin-top:20px}
+img{width:100%;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.2)}
+button{padding:10px 20px;border:none;border-radius:8px;background:#111;color:#fff;font-size:16px;cursor:pointer}
+footer{background:#111;color:#fff;text-align:center;padding:10px;margin-top:30px}
+</style>
+<script>
+function showSection(id){
+ document.getElementById('home').style.display='none';
+ document.getElementById('gallery1').style.display='none';
+ document.getElementById('gallery2').style.display='none';
+ document.getElementById('gallery3').style.display='none';
+ document.getElementById('gallery4').style.display='none';
+ document.getElementById('contact').style.display='none';
+ document.getElementById(id).style.display='block';
+}
+</script>
+</head>
+<body>
+<header>
+<h1>موقع أسامة الفوري</h1>
+<nav>
+<a onclick="showSection('home')">الرئيسية</a>
+<a onclick="showSection('gallery1')">الصور 1</a>
+<a onclick="showSection('gallery2')">الصور 2</a>
+<a onclick="showSection('gallery3')">الصور 3</a>
+<a onclick="showSection('gallery4')">الصور 4</a>
+<a onclick="showSection('contact')">تواصل</a>
+</nav>
+</header>
+
+<section id="home">
+<h2>مرحباً بك</h2>
+<p>هذا موقع مرتب بملف واحد فقط</p>
+</section>
+
+<section id="gallery1" style="display:none">
+<h2>معرض الصور 1</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/300">
+<img src="https://via.placeholder.com/300">
+</div>
+</section>
+
+<section id="gallery2" style="display:none">
+<h2>معرض الصور 2</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/300">
+<img src="https://via.placeholder.com/300">
+</div>
+</section>
+
+<section id="gallery3" style="display:none">
+<h2>معرض الصور 3</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/300">
+<img src="https://via.placeholder.com/300">
+</div>
+</section>
+
+<section id="gallery4" style="display:none">
+<h2>معرض الصور 4</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/300">
+<img src="https://via.placeholder.com/300">
+</div>
+</section>
+
+<section id="contact" style="display:none">
+<h2>تواصل معنا</h2>
+<p>📧 البريد: example@email.com</p>
+<p>📱 انستغرام: @osama</p>
+</section>
+
+<footer>
+© 2025 جميع الحقوق محفوظة
+</footer>
+</body>
+</html>
+<style>
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background: linear-gradient(to bottom, #f0f2f5, #d9e2f0); /* خلفية متدرجة */
+}
+
+header {
+    background: #1a1a1a;
+    color: #fff;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background: #333;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #333;
+}
+
+footer {
+    background: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
+</style>
